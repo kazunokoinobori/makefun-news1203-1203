@@ -261,7 +261,7 @@ d.rectangle([48, 152, 240, 158], fill=ORANGE)
 
 d.rectangle([0, H - 62, W, H], fill=(8, 11, 15))
 d.text((48, H - 48),
-       "El Niño storm swamps Los Angeles — rescues under way",
+       "El Niño storm swamps Southern California — rescues under way",
        font=font(26), fill=WHITE)
 
 img.save(OUT, "PNG", optimize=True)
